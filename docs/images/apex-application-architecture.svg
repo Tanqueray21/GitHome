@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520">
+  <rect width="1100" height="520" fill="#f7f9fb"/>
+  <text x="550" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1f2937">Oracle APEX ”(Ó„</text>
+  <rect x="70" y="95" width="960" height="360" rx="18" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  <text x="550" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1d4ed8">Application</text>
+
+  <rect x="120" y="180" width="250" height="210" rx="14" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/>
+  <text x="245" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1e40af">Shared Components</text>
+  <text x="145" y="255" font-family="Arial, sans-serif" font-size="15" fill="#111827">" LOV / h<</text>
+  <text x="145" y="285" font-family="Arial, sans-serif" font-size="15" fill="#111827">" CP / {U¤Á</text>
+  <text x="145" y="315" font-family="Arial, sans-serif" font-size="15" fill="#111827">" ÜU / ü*</text>
+  <text x="145" y="345" font-family="Arial, sans-serif" font-size="15" fill="#111827">" ”(y / Y‡ö</text>
+
+  <rect x="425" y="180" width="250" height="210" rx="14" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="550" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#166534">Pages</text>
+  <text x="450" y="255" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Page 1 Home</text>
+  <text x="450" y="285" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Page 7 Query</text>
+  <text x="450" y="315" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Page 15 Edit</text>
+  <text x="450" y="345" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Page 27 Add</text>
+
+  <rect x="730" y="180" width="250" height="210" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="855" y="215" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#92400e">Database Objects</text>
+  <text x="755" y="255" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Tables</text>
+  <text x="755" y="285" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Views</text>
+  <text x="755" y="315" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Packages</text>
+  <text x="755" y="345" font-family="Arial, sans-serif" font-size="15" fill="#111827">" Procedures / Functions</text>
+
+  <path d="M370 285 H425" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M675 285 H730" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <text x="550" y="485" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">q«Äö¡ububÇ SQL / PL/SQL ¿îpn“ùa</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="380" viewBox="0 0 1100 380" role="img" aria-labelledby="title desc">
+  <title id="title">Oracle APEX request lifecycle</title>
+  <desc id="desc">A diagram showing the request flow from browser to APEX engine, validations, computations, processes, database and render response.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .box { fill: #ffffff; stroke: #2563eb; stroke-width: 2; rx: 12; }
+      .db { fill: #ecfeff; stroke: #0891b2; stroke-width: 2; }
+      .txt { font-family: Arial, sans-serif; fill: #0f172a; font-size: 16px; font-weight: 700; }
+      .sub { font-family: Arial, sans-serif; fill: #475569; font-size: 13px; }
+      .arrow { stroke: #2563eb; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect class="bg" width="1100" height="380"/>
+  <rect class="box" x="40" y="80" width="145" height="90"/>
+  <text class="txt" x="112" y="116" text-anchor="middle">Browser</text>
+  <text class="sub" x="112" y="143" text-anchor="middle">submit / ajax</text>
+
+  <rect class="box" x="240" y="80" width="150" height="90"/>
+  <text class="txt" x="315" y="116" text-anchor="middle">APEX Engine</text>
+  <text class="sub" x="315" y="143" text-anchor="middle">session state</text>
+
+  <rect class="box" x="445" y="45" width="165" height="75"/>
+  <text class="txt" x="527" y="78" text-anchor="middle">Validations</text>
+  <text class="sub" x="527" y="101" text-anchor="middle">required / custom</text>
+
+  <rect class="box" x="445" y="150" width="165" height="75"/>
+  <text class="txt" x="527" y="183" text-anchor="middle">Processes</text>
+  <text class="sub" x="527" y="206" text-anchor="middle">PL/SQL / DML</text>
+
+  <ellipse class="db" cx="735" cy="135" rx="105" ry="62"/>
+  <text class="txt" x="735" y="125" text-anchor="middle">Oracle DB</text>
+  <text class="sub" x="735" y="151" text-anchor="middle">tables / packages</text>
+
+  <rect class="box" x="910" y="80" width="150" height="90"/>
+  <text class="txt" x="985" y="116" text-anchor="middle">Render Page</text>
+  <text class="sub" x="985" y="143" text-anchor="middle">HTML / JSON</text>
+
+  <path class="arrow" d="M185 125 H230"/>
+  <path class="arrow" d="M390 115 C420 92 425 85 445 82"/>
+  <path class="arrow" d="M390 140 C420 166 425 180 445 187"/>
+  <path class="arrow" d="M610 82 C655 82 650 116 662 123"/>
+  <path class="arrow" d="M610 187 C655 187 650 154 662 147"/>
+  <path class="arrow" d="M840 135 H900"/>
+  <path class="arrow" d="M985 170 C985 305 115 305 115 180"/>
+
+  <text class="sub" x="550" y="305" text-anchor="middle">8ÃŸPage Items to Submit ³š Ajax/7°öê›uby Þð</text>
+</svg>

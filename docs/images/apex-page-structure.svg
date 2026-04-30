@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540">
+  <style>
+    .title{font:700 26px Arial,sans-serif;fill:#123}
+    .label{font:600 16px Arial,sans-serif;fill:#123}
+    .text{font:14px Arial,sans-serif;fill:#345}
+    .box{fill:#f8fbff;stroke:#2b6cb0;stroke-width:2;rx:12}
+    .region{fill:#edf7ed;stroke:#2f855a;stroke-width:2;rx:10}
+    .item{fill:#fff7ed;stroke:#c05621;stroke-width:2;rx:10}
+    .process{fill:#fef2f2;stroke:#c53030;stroke-width:2;rx:10}
+    .arrow{stroke:#4a5568;stroke-width:2;marker-end:url(#arrow)}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#4a5568"/>
+    </marker>
+  </defs>
+  <rect x="20" y="20" width="940" height="500" fill="#ffffff" stroke="#d9e2ec" stroke-width="2" rx="18"/>
+  <text x="40" y="62" class="title">Oracle APEX ubÐLÓ„</text>
+  <rect x="60" y="95" width="860" height="90" class="box"/>
+  <text x="90" y="128" class="label">Page ub</text>
+  <text x="90" y="156" class="text">ub/ APEX „ú,UC+ RegionsItemsButtonsDynamic ActionsProcessesBranches</text>
+  <rect x="70" y="225" width="230" height="190" class="region"/>
+  <text x="95" y="260" class="label">Regions :ß</text>
+  <text x="95" y="292" class="text">Classic Report</text>
+  <text x="95" y="318" class="text">Interactive Report</text>
+  <text x="95" y="344" class="text">Interactive Grid</text>
+  <text x="95" y="370" class="text">Form / Cards / Chart</text>
+  <rect x="375" y="225" width="230" height="190" class="item"/>
+  <text x="400" y="260" class="label">Items & Buttons</text>
+  <text x="400" y="292" class="text">P1_DEPTNO / P1_EMPNO</text>
+  <text x="400" y="318" class="text">Hidden / Select List / Date</text>
+  <text x="400" y="344" class="text">Submit / Redirect / Dialog</text>
+  <text x="400" y="370" class="text">Session State ÝX<</text>
+  <rect x="680" y="225" width="230" height="190" class="process"/>
+  <text x="705" y="260" class="label">Processes & DA</text>
+  <text x="705" y="292" class="text">Before Header Ë</text>
+  <text x="705" y="318" class="text">After Submit ™pn“</text>
+  <text x="705" y="344" class="text">Dynamic Action @è7°</text>
+  <text x="705" y="370" class="text">Branch uból</text>
+  <line x1="185" y1="185" x2="185" y2="225" class="arrow"/>
+  <line x1="490" y1="185" x2="490" y2="225" class="arrow"/>
+  <line x1="795" y1="185" x2="795" y2="225" class="arrow"/>
+  <line x1="300" y1="320" x2="375" y2="320" class="arrow"/>
+  <line x1="605" y1="320" x2="680" y2="320" class="arrow"/>
+  <text x="68" y="470" class="text">Í¹uby<( Session State - ¥h Ajax 7°öMn Page Items to Submit</text>
+</svg>
