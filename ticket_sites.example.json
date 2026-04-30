@@ -1,0 +1,12 @@
+{
+  "sites": [
+    {
+      "name": "示例票务页面",
+      "url": "https://example.com",
+      "css_selector": "body",
+      "available_keywords": ["有票", "立即购买", "可售", "售票中"],
+      "sold_out_keywords": ["缺货", "售罄", "无票"],
+      "open_when_available": false
+    }
+  ]
+}
