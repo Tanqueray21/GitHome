@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360">
+  <rect width="980" height="360" fill="#f8fafc"/>
+  <text x="490" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#0f172a">APEX Dynamic Action gLA</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <g font-family="Arial" font-size="15">
+    <rect x="40" y="100" width="150" height="90" rx="12" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="115" y="135" text-anchor="middle" font-weight="700" fill="#1e3a8a">Event</text>
+    <text x="115" y="160" text-anchor="middle" fill="#334155">Click / Change</text>
+    <line x1="190" y1="145" x2="255" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="255" y="100" width="150" height="90" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="330" y="135" text-anchor="middle" font-weight="700" fill="#14532d">Selection</text>
+    <text x="330" y="160" text-anchor="middle" fill="#334155">Item / Button / CSS</text>
+    <line x1="405" y1="145" x2="470" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="470" y="100" width="150" height="90" rx="12" fill="#fef3c7" stroke="#d97706"/>
+    <text x="545" y="135" text-anchor="middle" font-weight="700" fill="#78350f">Condition</text>
+    <text x="545" y="160" text-anchor="middle" fill="#334155">Client-side $­</text>
+    <line x1="620" y1="145" x2="685" y2="145" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="685" y="100" width="150" height="90" rx="12" fill="#fee2e2" stroke="#dc2626"/>
+    <text x="760" y="135" text-anchor="middle" font-weight="700" fill="#7f1d1d">True Actions</text>
+    <text x="760" y="160" text-anchor="middle" fill="#334155">Set / Execute / Refresh</text>
+    <line x1="760" y1="190" x2="760" y2="235" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="685" y="235" width="150" height="80" rx="12" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="760" y="268" text-anchor="middle" font-weight="700" fill="#4c1d95">Result</text>
+    <text x="760" y="292" text-anchor="middle" fill="#334155">ubô° / ï</text>
+    <line x1="545" y1="190" x2="545" y2="235" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="6 5"/>
+    <rect x="470" y="235" width="150" height="80" rx="12" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="545" y="268" text-anchor="middle" font-weight="700" fill="#334155">False Actions</text>
+    <text x="545" y="292" text-anchor="middle" fill="#334155">ï	gL</text>
+  </g>
+</svg>
