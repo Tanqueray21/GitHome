@@ -143,3 +143,7 @@ ticket_sites.example.json   示例配置
 requirements.txt            Python 依赖
 README.md                   使用 SOP
 ```
+
+## 9. 文档
+
+- [Oracle ERP FA ER Model 数据模型说明](docs/oracle-erp-fa-er-model-guide.md)
